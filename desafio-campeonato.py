@@ -95,12 +95,12 @@ while True:
         else:
             if opcao == 1:
                 proximo_id = cadastrar(proximo_id)
-            if opcao == 2:
+            elif opcao == 2:
                 listar()
                 sleep(3)
-            if opcao == 3:
+            elif opcao == 3:
                 deletar()
-            if opcao == 4:
+            elif opcao == 4:
                 print("Finalizando o programa...")
 
                 sleep(1.5)
