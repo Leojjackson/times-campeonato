@@ -1,6 +1,6 @@
 # Desafio proposto pelo Gemini(Eu pedi um desafio para testar conhecimentos já adquiridos)
  
-  Desafio consiste em criar um programa que gerencie u=inscriçoes em um campeonato de futebol.
+  Desafio consiste em criar um programa que gerencie inscrições em um campeonato de futebol.
   onde seria possivel cadastrar muitos time.
   
  **1º Função**
